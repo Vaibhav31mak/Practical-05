@@ -1,0 +1,14 @@
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\bin\Debug\net10.0\Exception-Handling.exe
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\bin\Debug\net10.0\Exception-Handling.deps.json
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\bin\Debug\net10.0\Exception-Handling.runtimeconfig.json
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\bin\Debug\net10.0\Exception-Handling.dll
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\bin\Debug\net10.0\Exception-Handling.pdb
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.AssemblyInfoInputs.cache
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.AssemblyInfo.cs
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.csproj.CoreCompileInputs.cache
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.dll
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\refint\Exception-Handling.dll
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.pdb
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\Exception-Handling.genruntimeconfig.cache
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-05\Exception-Handling\obj\Debug\net10.0\ref\Exception-Handling.dll
